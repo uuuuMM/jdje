@@ -1,1 +1,12 @@
-https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.21.1%2B2/OpenJDK17U-jdk_x64_linux_hotspot_17.0.21.1_2.tar.gz
+{
+  "$schema": "https://schemas.glavo.site/hmcl/accounts/1.0.0",
+  "accounts": [
+    {
+      "type": "offline",
+      "accountID": "یه-UUID-تصادفی",
+      "profileName": "اسم-تو",
+      "profileID": "اختیاری",
+      "skin": null
+    }
+  ]
+}
